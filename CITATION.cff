@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog — Reproducible Benchmark (postgres-connection-pooling-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/postgres-connection-pooling-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/data/postgresql-connection-pooling-pgbouncer-pgpool-odyssey"
+license: MIT
+date-released: "2026-12-10"
+preferred-citation:
+  type: article
+  title: "PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/data/postgresql-connection-pooling-pgbouncer-pgpool-odyssey"
